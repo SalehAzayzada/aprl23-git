@@ -1,21 +1,17 @@
-const sagirdAdi = "Saleh";
-let sagirdYasi = 15;
-const telebedirmi = false;
-let sevimliDil = "Saleh";
-let imtahanBali = 224;
-let telefonNomresi;
-let elaveMelumat = null;
+let mehsul1 = 15;
+let mehsul2 = 20;
+let meslul3 =10
 
-console.log("sagirdAdi:", sagirdAdi, typeof sagirdAdi);
-console.log("sagirdYasi:", sagirdYasi, typeof sagirdYasi);
-console.log("telebedirmi:", telebedirmi, typeof telebedirmi);
-console.log("sevimliDil:", sevimliDil, typeof sevimliDil);
-console.log("imtahanBali:", imtahanBali, typeof imtahanBali);
-console.log("telefonNomresi:", telefonNomresi, typeof telefonNomresi);
-console.log("elaveMelumat:", elaveMelumat, typeof elaveMelumat);
+ let umumiqiymet = mehsul1 + mehsul2 + meslul3;
+   let endrimliqiymet = umumiqiymet - 5;
+   let adambasina = endrimliqiymet / 2;
+   let nisbet = meslul3 / mehsul2;
+   let kv15 = 15 ** 2;
+   let qaliq = 20 % 3
 
-sagirdYasi = 16;
-sevimliDil = "Saleh";
-
-console.log("sagirdYasi:", sagirdYasi, typeof sagirdYasi);
-console.log("sevimliDil:", sevimliDil, typeof sevimliDil);
+console.log (" 1.umumi qiymet:", umumiqiymet,"AZN");
+  console.log (" 2.endrimden sonra:", endrimliqiymet,"AZN");
+  console.log (" 3. her nefere dusen:", adambasina,"AZN");
+  console.log (" 4.nisbet (3-cu / 2-ci):", nisbet);
+  console.log ("5. 15^2:,kv15");
+  console.log ( "6. 20 % 3 qaliq:", qaliq);
